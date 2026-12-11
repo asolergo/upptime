@@ -11,8 +11,8 @@
     "uptimeMonth": "99.26%",
     "uptimeYear": "99.85%",
     "time": 124,
-    "timeDay": 79,
-    "timeWeek": 83,
+    "timeDay": 114,
+    "timeWeek": 87,
     "timeMonth": 100,
     "timeYear": 114,
     "dailyMinutesDown": {
@@ -38,9 +38,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 204,
-    "timeDay": 97,
-    "timeWeek": 139,
-    "timeMonth": 181,
+    "timeDay": 190,
+    "timeWeek": 137,
+    "timeMonth": 180,
     "timeYear": 201,
     "dailyMinutesDown": {}
   },
@@ -56,9 +56,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 277,
-    "timeDay": 295,
-    "timeWeek": 254,
-    "timeMonth": 253,
+    "timeDay": 256,
+    "timeWeek": 302,
+    "timeMonth": 252,
     "timeYear": 269,
     "dailyMinutesDown": {}
   },
@@ -68,7 +68,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/oficinaempresas.bankia.es.ico",
     "slug": "bankia-online-empresas",
     "status": "down",
-    "uptime": "18.27%",
+    "uptime": "18.26%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -79,7 +79,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-10": 831,
+      "2026-12-11": 862,
+      "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
@@ -442,8 +443,7 @@
       "2025-12-15": 1440,
       "2025-12-14": 1440,
       "2025-12-13": 1440,
-      "2025-12-12": 1440,
-      "2025-12-11": 1440
+      "2025-12-12": 1440
     }
   },
   {
@@ -458,10 +458,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 43,
-    "timeDay": 33,
-    "timeWeek": 35,
+    "timeDay": 56,
+    "timeWeek": 37,
     "timeMonth": 40,
-    "timeYear": 42,
+    "timeYear": 43,
     "dailyMinutesDown": {}
   },
   {
@@ -481,7 +481,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-10": 831,
+      "2026-12-11": 862,
+      "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
@@ -844,8 +845,7 @@
       "2025-12-15": 1440,
       "2025-12-14": 1440,
       "2025-12-13": 1440,
-      "2025-12-12": 1440,
-      "2025-12-11": 1440
+      "2025-12-12": 1440
     }
   }
 ]
