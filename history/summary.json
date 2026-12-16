@@ -9,14 +9,13 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.26%",
-    "uptimeYear": "99.85%",
+    "uptimeYear": "99.86%",
     "time": 124,
-    "timeDay": 61,
-    "timeWeek": 89,
-    "timeMonth": 88,
-    "timeYear": 111,
+    "timeDay": 72,
+    "timeWeek": 84,
+    "timeMonth": 89,
+    "timeYear": 110,
     "dailyMinutesDown": {
-      "2025-12-16": 40,
       "2026-04-10": 54,
       "2026-05-09": 53,
       "2026-06-02": 226,
@@ -36,10 +35,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 203,
-    "timeDay": 33,
-    "timeWeek": 150,
-    "timeMonth": 170,
-    "timeYear": 202,
+    "timeDay": 52,
+    "timeWeek": 134,
+    "timeMonth": 164,
+    "timeYear": 199,
     "dailyMinutesDown": {}
   },
   {
@@ -53,11 +52,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 277,
-    "timeDay": 1292,
-    "timeWeek": 350,
-    "timeMonth": 272,
-    "timeYear": 272,
+    "time": 279,
+    "timeDay": 1280,
+    "timeWeek": 490,
+    "timeMonth": 311,
+    "timeYear": 274,
     "dailyMinutesDown": {}
   },
   {
@@ -77,7 +76,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1141,
+      "2026-12-16": 687,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -440,8 +440,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -456,8 +455,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 43,
-    "timeDay": 20,
-    "timeWeek": 41,
+    "timeDay": 26,
+    "timeWeek": 38,
     "timeMonth": 38,
     "timeYear": 43,
     "dailyMinutesDown": {}
@@ -479,7 +478,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1141,
+      "2026-12-16": 687,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -842,8 +842,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   }
 ]
